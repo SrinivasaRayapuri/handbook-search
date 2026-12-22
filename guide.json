@@ -1,0 +1,8 @@
+[
+  {"id":"H1","topic":"Bicycle reservation","tags":"bike bicycle cycle storage booking","answer":"Reserve a bicycle space before boarding. Folding bikes in bags travel as luggage.","active":true},
+  {"id":"H2","topic":"Refund deadline","tags":"refund refunds ticket deadline cancellation","answer":"Request a refund within 14 days of the original departure.","active":true},
+  {"id":"H3","topic":"Lost luggage","tags":"lost missing luggage bags property","answer":"Report missing luggage at the station desk and keep your reference number.","active":true},
+  {"id":"H4","topic":"Pets on board","tags":"pet pets dog dogs cat cats","answer":"Small pets travel in a closed carrier. Assistance dogs can stay beside their handler.","active":true},
+  {"id":"H5","topic":"Seat changes","tags":"seat seats change move reservation","answer":"Change your seat in the booking app until 30 minutes before departure.","active":true},
+  {"id":"H0","topic":"Refund deadline","tags":"refund refunds ticket deadline cancellation","answer":"Request a refund within 30 days of departure.","active":false}
+]
