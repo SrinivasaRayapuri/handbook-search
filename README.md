@@ -24,6 +24,14 @@ A citation can be accurate while answering the wrong question. On this small dev
 
 [search.py](search.py) orders candidates with BM25, then selects by distinct query terms matched. It requires at least half the terms before handling ties. [compare.py](compare.py) compares TF-IDF vectors of 3–5 character fragments by cosine similarity. It requires a minimum score and a margin over the next match. This measures spelling overlap. Unrelated synonyms can still fail. Both implementations return literal passages and run in memory.
 
+## Generate a cited answer
+
+Run `python3 grounded.py` to replay [the recorded answers](answers.json). To collect new responses with Gemma 4 12B installed in a running local Ollama, use `python3 grounded.py --record fresh.json`. The original recording is preserved.
+
+Both retrievers must agree on one active passage. The generator sees a question of at most 300 characters and an excerpt of at most 400. It must return the source ID and one complete sentence. The verifier rejects changed text, unsupported IDs and malformed responses. An unavailable model sends the question to review. The trace includes the exact context, model output, status and elapsed time.
+
+On 12 fictional questions, six answers cited the correct page, two answerable questions were held and all four ambiguous or unsupported questions were held before generation. Six local requests ran. For “can I take my bike” the model quoted the folding-bike exception. That is a genuine citation but an incomplete answer. The replay displays the full rule beside partial extracts. Correct source selection is only one part of answer quality.
+
 ## Try a change
 
 In a practice copy, raise the vector margin from 0.08 to 0.18. Replay the same 12 questions. Record which good answers disappear and whether both ambiguous questions are held back. Use fresh questions before choosing a production threshold.

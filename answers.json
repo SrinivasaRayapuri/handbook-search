@@ -1,0 +1,116 @@
+[
+  {
+    "question": "refund deadline",
+    "context": [
+      "H2",
+      "Request a refund within 14 days of the original departure."
+    ],
+    "model": "gemma4:12b",
+    "output": {
+      "id": "H2",
+      "answer": "Request a refund within 14 days of the original departure."
+    },
+    "status": "cited",
+    "seconds": 9.454
+  },
+  {
+    "question": "can I take my bike",
+    "context": [
+      "H1",
+      "Reserve a bicycle space before boarding. Folding bikes in bags travel as luggage."
+    ],
+    "model": "gemma4:12b",
+    "output": {
+      "id": "H1",
+      "answer": "Folding bikes in bags travel as luggage."
+    },
+    "status": "cited",
+    "seconds": 1.419
+  },
+  {
+    "question": "missing luggage",
+    "context": [
+      "H3",
+      "Report missing luggage at the station desk and keep your reference number."
+    ],
+    "model": "gemma4:12b",
+    "output": {
+      "id": "H3",
+      "answer": "Report missing luggage at the station desk and keep your reference number."
+    },
+    "status": "cited",
+    "seconds": 1.747
+  },
+  {
+    "question": "travelling with cats",
+    "status": "held",
+    "context": null
+  },
+  {
+    "question": "seat change",
+    "context": [
+      "H5",
+      "Change your seat in the booking app until 30 minutes before departure."
+    ],
+    "model": "gemma4:12b",
+    "output": {
+      "id": "H5",
+      "answer": "Change your seat in the booking app until 30 minutes before departure."
+    },
+    "status": "cited",
+    "seconds": 1.815
+  },
+  {
+    "question": "bicycles",
+    "status": "held",
+    "context": null
+  },
+  {
+    "question": "dog carrier",
+    "context": [
+      "H4",
+      "Small pets travel in a closed carrier. Assistance dogs can stay beside their handler."
+    ],
+    "model": "gemma4:12b",
+    "output": {
+      "id": "H4",
+      "answer": "Small pets travel in a closed carrier."
+    },
+    "status": "cited",
+    "seconds": 1.859
+  },
+  {
+    "question": "lost property",
+    "context": [
+      "H3",
+      "Report missing luggage at the station desk and keep your reference number."
+    ],
+    "model": "gemma4:12b",
+    "output": {
+      "id": "H3",
+      "answer": "Report missing luggage at the station desk and keep your reference number."
+    },
+    "status": "cited",
+    "seconds": 1.657
+  },
+  {
+    "question": "wifi pricing",
+    "status": "held",
+    "context": null
+  },
+  {
+    "question": "parking",
+    "status": "held",
+    "context": null
+  },
+  {
+    "question": "refund dog",
+    "status": "held",
+    "context": null
+  },
+  {
+    "question": "refund dog telescope comet nebula asteroid",
+    "status": "held",
+    "context": null
+  }
+]
